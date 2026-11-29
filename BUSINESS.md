@@ -90,7 +90,7 @@ it triggers produce these events **in Hotel8:PMS** (see `services/pms/DESIGN.md`
 |---|---|
 | Anonymous guest | Searches dates, compares rooms/rates, books with contact details + payment guarantee, receives confirmation. |
 | Loyalty member | Signs in, books with member rates and points preview, manages bookings. |
-| Marketing/Revenue manager | Configures hero content, promo codes, and rate display rules through the property's PMS admin surface (hotel8:pms admin RFW pages). |
+| Marketing/Revenue manager | Configures hero content, promo codes, and rate display rules through the property's PMS admin surface (hotel8:pms admin SDUI pages). |
 | Metasearch visitor | Lands from a Hotel8:Meta deep link and converts on the same rate seen in the ad. |
 
 ## 7. KPIs / Success Criteria
