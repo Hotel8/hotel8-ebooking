@@ -64,8 +64,8 @@ BFF holds sessions server-side and the browser presents a session cookie.
 ## 5. Rationale, Trade-offs, and Alternatives
 
 * **Hand-rolled models over codegen.** The apps consume stable PMS contract
-  endpoints through the BFF; generated clients would couple a web app to Rust
-  crate churn for little gain. Mappers are explicit and JSON-key mistakes
+  endpoints through the BFF; generated clients would couple a web app to crate
+  churn for little gain. Mappers are explicit and JSON-key mistakes
   surface at one reviewable place per class. Rejected: `build_runner` codegen
   (adds a build stage without safety beyond the snake_case renames already
   reviewed by hand).
